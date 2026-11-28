@@ -1,4 +1,4 @@
-import type { ProfileText } from "./base";
+import { tuvozGallery, type ProfileText } from "./base";
 
 export const en: ProfileText = {
   role: "Fullstack Developer · UI/UX",
@@ -78,6 +78,14 @@ export const en: ProfileText = {
     },
     tuvoz: {
       title: "Tu Voz",
+      gallery: tuvozGallery([
+        "The assistant records a sale over chat and answers with the business's own data",
+        "Dashboard with money in, profit and sales for the period",
+        "Best sellers and sales by category",
+        "New sale: search, add to the cart and confirm",
+        "Inventory with categories and low-stock alerts",
+        "Product page with its full stock history"
+      ]),
       tagline: "Sell by talking: inventory and sales with an AI agent.",
       description:
         "Inventory and sales management for small merchants, with an AI agent that understands both text and voice. Instead of hunting for products and filling in forms with a queue at the counter, the seller says “sold two 50 m rolls of fabric” and the agent drafts the sale for them to confirm.",

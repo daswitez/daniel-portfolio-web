@@ -140,20 +140,18 @@
   scrollbar-width: thin;
 }
 
+/* Same height for every shot (they have different proportions); the caption wraps to the image width. */
 .shot {
   flex: none;
-  width: min(620px, 85%);
+  width: min-content;
   scroll-snap-align: start;
-}
-
-.shotMobile {
-  width: 200px;
 }
 
 .shot img {
   display: block;
-  width: 100%;
-  height: auto;
+  width: auto;
+  max-width: none;
+  height: clamp(170px, 30vw, 290px);
   border-radius: 12px;
   background: var(--sunken);
   box-shadow:
@@ -218,6 +216,8 @@
 .caseStats div {
   display: flex;
   flex-direction: column-reverse;
+  /* Number on top even when labels wrap to a different number of lines. */
+  justify-content: flex-end;
   gap: 2px;
   padding: 12px 14px;
   border-radius: 14px;

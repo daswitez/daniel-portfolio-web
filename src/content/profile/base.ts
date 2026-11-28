@@ -1,6 +1,7 @@
 import type {
   Experience,
   Project,
+  ProjectShot,
   SocialLink,
   StackGroup,
 } from "@/types/profile";
@@ -111,6 +112,20 @@ export const PROJECTS: Array<
     url: "https://tu-voz-bay.vercel.app",
   },
 ];
+
+/** Capturas de Tu Voz (la app está detrás de un login). Los textos van en cada idioma. */
+const TUVOZ_SHOTS = [
+  { src: "/previews/tuvoz/asistente.webp", width: 1568, height: 726 },
+  { src: "/previews/tuvoz/panel.webp", width: 1568, height: 726 },
+  { src: "/previews/tuvoz/ranking.webp", width: 1568, height: 726 },
+  { src: "/previews/tuvoz/nueva-venta.webp", width: 1568, height: 726 },
+  { src: "/previews/tuvoz/productos.webp", width: 1568, height: 430 },
+  { src: "/previews/tuvoz/ficha.webp", width: 968, height: 726 },
+] as const;
+
+/** Une las capturas de Tu Voz con sus textos (mismo orden que TUVOZ_SHOTS). */
+export const tuvozGallery = (captions: readonly string[]): ProjectShot[] =>
+  TUVOZ_SHOTS.map((shot, i) => ({ ...shot, caption: captions[i] ?? "" }));
 
 type ProjectTextKey =
   | "title"

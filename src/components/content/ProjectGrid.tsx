@@ -133,7 +133,7 @@ function Gallery({ shots }: { shots: readonly ProjectShot[] }) {
             width={shot.width}
             height={shot.height}
             alt={shot.caption}
-            sizes={shot.mobile ? "220px" : "(max-width: 640px) 85vw, 620px"}
+            sizes="(max-width: 640px) 400px, 640px"
           />
           <span>{shot.caption}</span>
         </li>

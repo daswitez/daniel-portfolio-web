@@ -18,7 +18,7 @@ export const identity = {
   email: "danielmercadosubirana@gmail.com",
   repoUrl: "https://github.com/daswitez/daniel-portfolio-web",
   figmaUrl:
-    "https://www.figma.com/community/file/1706822224086220281/portfolio-macos-style",
+    "https://www.figma.com/community/file/1706822224086220281",
   links: [
     {
       label: "GitHub",
@@ -95,7 +95,7 @@ export const PROJECTS: Array<
     color: "#f4efe6",
     previewPage: "landed",
     figmaUrl:
-      "https://www.figma.com/design/0mVdNCCrp1UMkcOu17RUjT/Landed",
+      "https://www.figma.com/community/file/1708632986696041585/landed",
   },
   {
     key: "tuvoz",

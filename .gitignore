@@ -44,3 +44,6 @@ next-env.d.ts
 # AI assistant / agent config (local only)
 .agents/
 .claude/
+
+# Showcase images for Dribbble / Figma Community (local only)
+/showcase/

@@ -1,4 +1,4 @@
-import { tuvozGallery, type ProfileText } from "./base";
+import { youtalkGallery, type ProfileText } from "./base";
 
 export const en: ProfileText = {
   role: "Fullstack Developer · UI/UX",
@@ -76,15 +76,19 @@ export const en: ProfileText = {
       ],
       note: "Portfolio project: the homes, people and company in the demo are fictional. To try it: Sign in → Try the demo.",
     },
-    tuvoz: {
-      title: "Tu Voz",
-      gallery: tuvozGallery([
-        "The assistant records a sale over chat and answers with the business's own data",
-        "Dashboard with money in, profit and sales for the period",
-        "Best sellers and sales by category",
-        "New sale: search, add to the cart and confirm",
-        "Inventory with categories and low-stock alerts",
-        "Product page with its full stock history"
+    youtalk: {
+      title: "youTalk",
+      gallery: youtalkGallery([
+        "youTalk: say the sale and the shop keeps count",
+        "The challenge: a busy counter and a notebook that can't keep up",
+        "Voice first: say the sale, then confirm it",
+        "An assistant that creates products and tells you what's missing",
+        "Find any product by scanning its QR label",
+        "A dashboard in plain words anyone can read",
+        "Stock per branch, full history and a team with roles",
+        "Made for the phone behind the counter",
+        "Design system: warm paper, honey and ink",
+        "From the counter to production, in numbers",
       ]),
       tagline: "Sell by talking: inventory and sales with an AI agent.",
       description:

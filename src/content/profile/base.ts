@@ -35,7 +35,7 @@ export const identity = {
 };
 
 export type ExperienceKey = "solvertic" | "grazia" | "freelance";
-export type ProjectKey = "landed" | "tuvoz";
+export type ProjectKey = "landed" | "youtalk";
 
 type ExperienceBase = Omit<
   Experience,
@@ -98,7 +98,7 @@ export const PROJECTS: Array<
       "https://www.figma.com/community/file/1708632986696041585/landed",
   },
   {
-    key: "tuvoz",
+    key: "youtalk",
     featured: true,
     tags: [
       "Next.js 16",
@@ -108,24 +108,33 @@ export const PROJECTS: Array<
       "Web Audio",
       "Tailwind CSS v4",
     ],
-    color: "#0f172a",
+    color: "#f2f0ea",
     url: "https://tu-voz-bay.vercel.app",
+    figmaUrl: "https://www.figma.com/community/file/1708673057865726149",
   },
 ];
 
-/** Capturas de Tu Voz (la app está detrás de un login). Los textos van en cada idioma. */
-const TUVOZ_SHOTS = [
-  { src: "/previews/tuvoz/asistente.webp", width: 1568, height: 726 },
-  { src: "/previews/tuvoz/panel.webp", width: 1568, height: 726 },
-  { src: "/previews/tuvoz/ranking.webp", width: 1568, height: 726 },
-  { src: "/previews/tuvoz/nueva-venta.webp", width: 1568, height: 726 },
-  { src: "/previews/tuvoz/productos.webp", width: 1568, height: 430 },
-  { src: "/previews/tuvoz/ficha.webp", width: 968, height: 726 },
-] as const;
+/** Case-study slides of youTalk (the app is behind a login). Captions live in each language. */
+const YOUTALK_SHOTS = [
+  "01-cover",
+  "02-challenge",
+  "03-voice-first",
+  "04-ai-assistant",
+  "05-qr-labels",
+  "06-plain-words-dashboard",
+  "07-stock-and-team",
+  "08-mobile",
+  "09-design-system",
+  "10-in-numbers",
+].map((name) => ({
+  src: `/previews/youtalk/${name}.webp`,
+  width: 1920,
+  height: 1080,
+}));
 
-/** Une las capturas de Tu Voz con sus textos (mismo orden que TUVOZ_SHOTS). */
-export const tuvozGallery = (captions: readonly string[]): ProjectShot[] =>
-  TUVOZ_SHOTS.map((shot, i) => ({ ...shot, caption: captions[i] ?? "" }));
+/** Pairs the youTalk slides with their captions (same order as YOUTALK_SHOTS). */
+export const youtalkGallery = (captions: readonly string[]): ProjectShot[] =>
+  YOUTALK_SHOTS.map((shot, i) => ({ ...shot, caption: captions[i] ?? "" }));
 
 type ProjectTextKey =
   | "title"

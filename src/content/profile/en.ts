@@ -76,6 +76,28 @@ export const en: ProfileText = {
       ],
       note: "Portfolio project: the homes, people and company in the demo are fictional. To try it: Sign in → Try the demo.",
     },
+    museo: {
+      title: "Museo Mundi",
+      tagline: "An art history museum you walk through by scrolling.",
+      description:
+        "A free, open-source digital museum in English and Spanish. Each art movement is a room with real public-domain works, short texts anyone can follow, scroll animations that show what the text is saying, and a hands-on lab to understand the idea by trying it.",
+      role: "Concept, art direction, content research and development, end to end",
+      highlights: [
+        "26 rooms, from cave art to Surrealism, each with its own period skin: palette, typeface, texture and cursor.",
+        "One lab per room: light the Altamira bison with a torch, draw vanishing lines or watch your eye mix Seurat’s dots. Hand-written WebGL2.",
+        "A custom scroll engine with no animation libraries: JavaScript computes one number per section and CSS decides what moves.",
+        "Real works only: a script queries The Met and Art Institute of Chicago APIs, checks they are CC0 and builds optimized images.",
+        "Bilingual with translated routes, keyboard- and reduced-motion-friendly, with no accounts and no tracking.",
+        "Open source (MIT), texts under CC BY 4.0, and docs written for people and for AI agents.",
+      ],
+      stats: [
+        { value: "26", label: "Rooms" },
+        { value: "26", label: "Labs" },
+        { value: "159", label: "Public-domain works" },
+        { value: "2", label: "Languages" },
+      ],
+      note: "Open, ongoing project. Every image is a photograph of a public-domain or CC0 work, with its source.",
+    },
     youtalk: {
       title: "youTalk",
       gallery: youtalkGallery([
@@ -127,6 +149,9 @@ export const en: ProfileText = {
       items: [
         "Node.js",
         "NestJS",
+        "PHP",
+        "Laravel",
+        "WordPress",
         "PostgreSQL",
         "Prisma",
         "Redis",

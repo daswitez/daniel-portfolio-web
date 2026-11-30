@@ -71,6 +71,8 @@ const OPEN_ALIASES: Record<string, OpenTarget> = {
   rlt: { kind: "safari", page: "rlt" },
   reallatinotalent: { kind: "safari", page: "rlt" },
   landed: { kind: "safari", page: "landed" },
+  museo: { kind: "safari", page: "museo" },
+  museomundi: { kind: "safari", page: "museo" },
 };
 
 /* ---------- commands ---------- */

@@ -35,7 +35,7 @@ export const identity = {
 };
 
 export type ExperienceKey = "solvertic" | "grazia" | "freelance";
-export type ProjectKey = "landed" | "youtalk";
+export type ProjectKey = "landed" | "museo" | "youtalk";
 
 type ExperienceBase = Omit<
   Experience,
@@ -96,6 +96,20 @@ export const PROJECTS: Array<
     previewPage: "landed",
     figmaUrl:
       "https://www.figma.com/community/file/1708632986696041585/landed",
+  },
+  {
+    key: "museo",
+    featured: true,
+    tags: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "WebGL2",
+      "Lenis",
+      "Tailwind CSS v4",
+    ],
+    color: "#1a120d",
+    previewPage: "museo",
   },
   {
     key: "youtalk",

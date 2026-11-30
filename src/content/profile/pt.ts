@@ -81,6 +81,28 @@ export const pt: ProfileText = {
       ],
       note: "Projeto de portfólio: as casas, pessoas e empresa da demo são fictícias. Para experimentar: Sign in → Try the demo.",
     },
+    museo: {
+      title: "Museo Mundi",
+      tagline: "Um museu de história da arte que se percorre com o scroll.",
+      description:
+        "Museu digital gratuito e de código aberto, em espanhol e inglês. Cada movimento artístico é uma sala com obras reais em domínio público, textos curtos para qualquer pessoa, animações ligadas ao scroll que mostram o que o texto diz e um laboratório para perceber a ideia experimentando-a.",
+      role: "Conceito, direção de arte, pesquisa de conteúdos e desenvolvimento, de ponta a ponta",
+      highlights: [
+        "26 salas, da arte rupestre ao Surrealismo, cada uma com a sua pele de época: paleta, tipografia, textura e cursor.",
+        "Um laboratório por sala: iluminar o bisonte de Altamira com uma tocha, traçar linhas de fuga ou ver o olho misturar os pontos de Seurat. WebGL2 escrito à mão.",
+        "Motor de scroll próprio e sem bibliotecas de animação: o JavaScript calcula um único número por secção e o CSS decide o que se move.",
+        "Só obras reais: um script consulta as APIs do Met e do Art Institute of Chicago, verifica que são CC0 e gera as imagens otimizadas.",
+        "Bilingue com rotas traduzidas, acessível por teclado e com movimento reduzido, sem contas nem rastreio.",
+        "Código aberto (MIT), textos CC BY 4.0 e documentação pensada para pessoas e para agentes de IA.",
+      ],
+      stats: [
+        { value: "26", label: "Salas" },
+        { value: "26", label: "Laboratórios" },
+        { value: "159", label: "Obras em domínio público" },
+        { value: "2", label: "Idiomas" },
+      ],
+      note: "Projeto aberto e em curso. Todas as imagens são fotografias de obras em domínio público ou CC0, com a sua fonte.",
+    },
     youtalk: {
       title: "youTalk",
       gallery: youtalkGallery([
@@ -132,6 +154,9 @@ export const pt: ProfileText = {
       items: [
         "Node.js",
         "NestJS",
+        "PHP",
+        "Laravel",
+        "WordPress",
         "PostgreSQL",
         "Prisma",
         "Redis",

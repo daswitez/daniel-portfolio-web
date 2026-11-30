@@ -77,6 +77,17 @@ export const SAFARI_PAGES: Record<SafariPageId, SafariPage> = {
     image: { src: "/previews/landed@2x.webp", width: 2880, height: 1800 },
     accent: "#f4efe6",
   },
+  museo: {
+    id: "museo",
+    type: "preview",
+    title: "Museo Mundi",
+    displayUrl: "museo-mundi.vercel.app",
+    href: "https://museo-mundi.vercel.app/",
+    // Sends no X-Frame-Options / frame-ancestors, so the tab is the real, browsable museum.
+    live: true,
+    image: { src: "/previews/museo-mundi@2x.webp", width: 2880, height: 1800 },
+    accent: "#1a120d",
+  },
 };
 
 export const DEFAULT_SAFARI_PAGE: SafariPageId = "game";

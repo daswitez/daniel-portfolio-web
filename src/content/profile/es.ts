@@ -81,6 +81,28 @@ export const es: ProfileText = {
       ],
       note: "Proyecto de portafolio: las casas, personas y empresa de la demo son ficticias. Para probarla: Sign in → Try the demo.",
     },
+    museo: {
+      title: "Museo Mundi",
+      tagline: "Un museo de historia del arte que se recorre haciendo scroll.",
+      description:
+        "Museo digital gratuito y de código abierto, en español e inglés. Cada movimiento artístico es una sala con obras reales de dominio público, textos breves para cualquier persona, animaciones ligadas al scroll que muestran lo que dice el texto y un laboratorio para entender la idea tocándola.",
+      role: "Concepto, dirección de arte, investigación de contenidos y desarrollo, de principio a fin",
+      highlights: [
+        "26 salas, de la cueva al Surrealismo, cada una con su propia piel de época: paleta, tipografía, textura y cursor.",
+        "Un laboratorio por sala: iluminar el bisonte de Altamira con una antorcha, trazar líneas de fuga o ver cómo el ojo mezcla los puntos de Seurat. WebGL2 escrito a mano.",
+        "Motor de scroll propio y sin librerías de animación: JavaScript calcula un solo número por sección y el CSS decide qué se mueve.",
+        "Solo obras reales: un script consulta las APIs del Met y del Art Institute of Chicago, verifica que sean CC0 y genera las imágenes optimizadas.",
+        "Bilingüe con rutas traducidas, accesible con teclado y con movimiento reducido, sin cuentas ni rastreo.",
+        "Código abierto (MIT), textos CC BY 4.0 y documentación pensada para personas y para agentes de IA.",
+      ],
+      stats: [
+        { value: "26", label: "Salas" },
+        { value: "26", label: "Laboratorios" },
+        { value: "159", label: "Obras de dominio público" },
+        { value: "2", label: "Idiomas" },
+      ],
+      note: "Proyecto abierto y en curso. Todas las imágenes son fotografías de obras de dominio público o CC0, con su fuente.",
+    },
     youtalk: {
       title: "youTalk",
       gallery: youtalkGallery([
@@ -132,6 +154,9 @@ export const es: ProfileText = {
       items: [
         "Node.js",
         "NestJS",
+        "PHP",
+        "Laravel",
+        "WordPress",
         "PostgreSQL",
         "Prisma",
         "Redis",

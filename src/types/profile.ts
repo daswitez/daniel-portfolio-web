@@ -20,7 +20,7 @@ export interface Experience {
   previewPage?: SafariPageId;
 }
 
-export type SafariPageId = "game" | "grazia" | "rlt" | "landed";
+export type SafariPageId = "game" | "grazia" | "rlt" | "landed" | "museo";
 
 export interface ProjectStat {
   value: string;

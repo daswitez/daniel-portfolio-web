@@ -1,7 +1,81 @@
 .footer {
-  padding: 32px max(5vw, 20px) 120px;
+  padding: 48px max(5vw, 20px) 120px;
   border-top: 0.5px solid var(--line);
   color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1.3fr 1.2fr 1.2fr 1fr;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.summary h2 {
+  margin: 0 0 10px;
+  color: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* The name reads as a name, not a column label. */
+.intro h2 {
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  opacity: 0.9;
+}
+
+.summary p {
+  margin: 0 0 8px;
+  max-width: 42ch;
+}
+
+.role {
+  font-weight: 500;
+}
+
+.summary ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.summary li + li {
+  margin-top: 8px;
+}
+
+.summary strong {
+  font-weight: 600;
+}
+
+.period {
+  display: block;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.legal {
+  margin: 40px 0 0;
   font-size: 12px;
   text-align: center;
+}
+
+@media (max-width: 900px) {
+  .summary {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .summary {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }

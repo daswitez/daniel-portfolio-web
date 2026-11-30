@@ -3,6 +3,7 @@
 import { OpenWindowButton } from "@/components/windows/OpenWindowButton";
 import { format } from "@/i18n/format";
 import { useI18n } from "@/i18n/I18nProvider";
+import { FULL_NAME } from "@/lib/site";
 import styles from "./Desktop.module.css";
 
 export function Hero() {
@@ -11,6 +12,10 @@ export function Hero() {
 
   return (
     <div className={styles.hero}>
+      {/* Full name in visible text: what people type into Google to find me. */}
+      <p className={styles.eyebrow}>
+        {FULL_NAME} · {profile.role}
+      </p>
       <h1>
         {format(t.hero.greeting, { name: profile.name })}
         <br />
